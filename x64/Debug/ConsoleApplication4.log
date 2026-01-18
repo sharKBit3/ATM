@@ -1,0 +1,11 @@
+﻿  ConsoleApplication4.cpp
+C:\Users\abdul\Desktop\C++vs\ATM\clsString.h(52,1): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\abdul\Desktop\C++vs\ATM\clsString.h(57,1): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\abdul\Desktop\C++vs\ATM\clsString.h(74,1): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\abdul\Desktop\C++vs\ATM\clsString.h(245,1): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\abdul\Desktop\C++vs\ATM\clsString.h(411,1): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\abdul\Desktop\C++vs\ATM\clsString.h(470,1): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\abdul\Desktop\C++vs\ATM\clsUtility.h(118,18): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\abdul\Desktop\C++vs\ATM\clsPerson.h(309): warning C4715: 'clsPerson::Withdraw': not all control paths return a value
+C:\Users\abdul\Desktop\C++vs\ATM\clsPerson.h(290): warning C4715: 'clsPerson::Save': not all control paths return a value
+  ConsoleApplication4.vcxproj -> C:\Users\abdul\Desktop\C++vs\ATM\x64\Debug\ConsoleApplication4.exe

@@ -1,0 +1,6 @@
+C:\Users\abdul\Desktop\vs\ConsoleApplication4\x64\Debug\ConsoleApplication4.exe
+C:\Users\abdul\Desktop\C++vs\ConsoleApplication4\x64\Debug\ConsoleApplication4.exe
+C:\Users\abdul\Desktop\Git\Library Project\x64\Debug\ConsoleApplication4.exe
+C:\Users\abdul\Desktop\Git\CPP\Cpp Projects\Library Project\x64\Debug\ConsoleApplication4.exe
+C:\Users\abdul\Desktop\C++vs\Library Project\x64\Debug\ConsoleApplication4.exe
+C:\Users\abdul\Desktop\C++vs\ATM\x64\Debug\ConsoleApplication4.exe
